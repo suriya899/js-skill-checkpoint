@@ -11,3 +11,10 @@ const secondProductList = [
 ];
 
 // เริ่มเขียนโค้ดตรงนี้
+const newProductList = [...firstProductList, ...secondProductList];
+
+// ประกาศ newProductList เพื่อเก็บผลลัพธ์ของการรวม Array
+//ใช้ spread Operator รวมหลายๆ array เป็น array เดียว [..., ...]
+
+console.log(newProductList)
+//ใช้ console.log แสดงผลการรวม array 
